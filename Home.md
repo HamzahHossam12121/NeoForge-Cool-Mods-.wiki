@@ -6,4 +6,4 @@ Download mods [from here](https://github.com/HamzahHossam12121/NeoForge-Cool-Mod
 
 ## Available Entries:
 
-- [Herobrine Behavior](../blob/main/README-herobrine-1.0.0-neoforge-1.21.4.md)  
+- [Herobrine V1](../blob/main/README-herobrine-1.0.0-neoforge-1.21.4.md)  
